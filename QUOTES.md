@@ -5082,3 +5082,9 @@
 
 ---
 
+### 2026-11-28 19:13:01 UTC
+
+> Java is to JavaScript what car is to carpet. - Chris Heilmann
+
+---
+
