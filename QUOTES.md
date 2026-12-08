@@ -5772,3 +5772,9 @@
 
 ---
 
+### 2026-12-08 00:53:25 UTC
+
+> A language that doesn't affect the way you think about programming is not worth knowing. - Alan Perlis
+
+---
+
