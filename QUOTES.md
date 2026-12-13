@@ -6336,3 +6336,9 @@
 
 ---
 
+### 2026-12-13 03:25:09 UTC
+
+> Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live. - John Woods
+
+---
+
