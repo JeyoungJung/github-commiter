@@ -7782,3 +7782,9 @@
 
 ---
 
+### 2026-12-23 18:19:58 UTC
+
+> The only way to do great work is to love what you do. - Steve Jobs
+
+---
+
