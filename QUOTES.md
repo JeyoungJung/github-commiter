@@ -7722,3 +7722,9 @@
 
 ---
 
+### 2026-12-23 18:19:48 UTC
+
+> The best error message is the one that never shows up. - Thomas Fuchs
+
+---
+
