@@ -8508,3 +8508,9 @@
 
 ---
 
+### 2026-12-29 19:18:04 UTC
+
+> That's the thing about people who think they hate computers. What they really hate is lousy programmers. - Larry Niven
+
+---
+
